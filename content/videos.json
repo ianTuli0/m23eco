@@ -1,1 +1,868 @@
-{}
+{
+  "inteiros-decimais": [
+    {
+      "title": "Conjuntos Numéricos: Números Naturais e Inteiros (Aula 1 de 4)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=Y_mYgLkuEl4",
+      "youtubeId": "Y_mYgLkuEl4",
+      "duration": "14min",
+      "description": "Aula teórica: conjuntos numéricos (naturais e inteiros), as suas propriedades e a representação na reta numérica.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "OPERAÇÕES COM NÚMEROS INTEIROS | NÚMEROS NEGATIVOS |",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=FeEE5sJaUdM",
+      "youtubeId": "FeEE5sJaUdM",
+      "duration": "20min",
+      "description": "Exemplos resolvidos passo a passo: as quatro operações com números inteiros positivos e negativos e a regra dos sinais.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "REVISE AS 6 OPERAÇÕES ESSENCIAIS COM NÚMEROS DECIMAIS",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=19ksgzttJ_4",
+      "youtubeId": "19ksgzttJ_4",
+      "duration": "8min",
+      "description": "Revisão prática: as seis operações com números decimais (adição, subtração, multiplicação, divisão, potência e raiz quadrada).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "ordem-operacoes": [
+    {
+      "title": "EXPRESSÕES NUMÉRICAS: Ordem nas Operações | Matemática Básica - Aula 3",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=BhDm2qGy780",
+      "youtubeId": "BhDm2qGy780",
+      "duration": "20min",
+      "description": "Aula teórica: prioridade das operações e uso de parênteses, parênteses retos e chavetas em expressões numéricas.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "EXPRESSÕES NUMÉRICAS - EXERCÍCIOS \\Prof. Gis/ MATEMÁTICA BÁSICA",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=amR4jBSPtn8",
+      "youtubeId": "amR4jBSPtn8",
+      "duration": "22min",
+      "description": "Exercícios resolvidos: resolução completa de uma lista de expressões numéricas, respeitando a ordem das operações.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "fracoes": [
+    {
+      "title": "FRAÇÕES (Parte 1): Notação de Frações e suas propriedades | Matemática Básica - Aula 4",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=YJyY6A_MOQc",
+      "youtubeId": "YJyY6A_MOQc",
+      "duration": "16min",
+      "description": "Aula teórica: notação de frações, frações equivalentes e redução ao mesmo denominador.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "FRAÇÕES (Parte 2): Operações Básicas | Matemática Básica - Aula 5",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=SgJpB78R7x0",
+      "youtubeId": "SgJpB78R7x0",
+      "duration": "17min",
+      "description": "Aula teórica: operações com frações (adição, subtração, multiplicação e divisão).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "EXERCÍCIOS DE FRAÇÃO - MATEMÁTICA BÁSICA \\Prof. Gis/",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=9DpDTkRxcCs",
+      "youtubeId": "9DpDTkRxcCs",
+      "duration": "22min",
+      "description": "Exercícios resolvidos: problemas com frações resolvidos passo a passo.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "potencias": [
+    {
+      "title": "POTENCIAÇÃO: Definição e Propriedades | Matemática Básica - Aula 6",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=4Vfw1XiHTpM",
+      "youtubeId": "4Vfw1XiHTpM",
+      "duration": "34min",
+      "description": "Aula teórica: definição de potência e as suas principais propriedades, com exemplos.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Exercícios Resolvidos sobre Propriedades da Potenciação | MAB #33",
+      "instructor": "Matemática Rio com Prof. Rafael Procopio",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=gzNVmoge5OM",
+      "youtubeId": "gzNVmoge5OM",
+      "duration": "15min",
+      "description": "Exercícios resolvidos: aplicação das propriedades das potências na simplificação de expressões.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "raizes": [
+    {
+      "title": "RADICIAÇÃO: Definição e Propriedades | Matemática Básica - Aula 7",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=QmIjZgKhAEo",
+      "youtubeId": "QmIjZgKhAEo",
+      "duration": "37min",
+      "description": "Aula teórica: definição de radiciação, raiz quadrada e propriedades dos radicais.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "SIMPLIFICAÇÃO DE RADICAIS | SIMPLIFICAÇÃO DE RAIZ | |RADICIAÇÃO | \\Prof. Gis/",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=5ulxKU0It6w",
+      "youtubeId": "5ulxKU0It6w",
+      "duration": "14min",
+      "description": "Aula prática: simplificação de radicais através da decomposição do radicando em fatores primos.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "RADICIAÇÃO - EXERCÍCIOS",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=uDrgzaOxYlg",
+      "youtubeId": "uDrgzaOxYlg",
+      "duration": "20min",
+      "description": "Exercícios resolvidos: operações com radicais, simplificação e problemas de área e perímetro com raízes.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "notacao-cientifica": [
+    {
+      "title": "POTÊNCIA DE DEZ E NOTAÇÃO CIENTÍFICA: Operações e Ordem de Grandeza | Matemática Básica - Aula 12",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=GPTxrh_mhow",
+      "youtubeId": "GPTxrh_mhow",
+      "duration": "22min",
+      "description": "Aula teórica: potências de base 10, escrita em notação científica, operações e ordem de grandeza.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "NOTAÇÃO CIENTÍFICA | OPERAÇÕES COM NÚMEROS EM NOTAÇÃO CIENTÍFICA",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=DDUhzvzXCHA",
+      "youtubeId": "DDUhzvzXCHA",
+      "duration": "18min",
+      "description": "Exercícios resolvidos: multiplicação, divisão, adição e subtração de números em notação científica.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "percentagens": [
+    {
+      "title": "PORCENTAGEM | COMO CALCULAR PORCENTAGEM | \\Prof. Gis/ #01",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=OjOyNmTt7Mw",
+      "youtubeId": "OjOyNmTt7Mw",
+      "duration": "17min",
+      "description": "Aula teórica: o que é uma percentagem, conversão entre fração, decimal e percentagem e como a calcular.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "PORCENTAGEM | AUMENTO E DESCONTO",
+      "instructor": "Dicasdemat Sandro Curió",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=3EefFSEF8Ds",
+      "youtubeId": "3EefFSEF8Ds",
+      "duration": "7min",
+      "description": "Aula teórica curta: como calcular aumentos e descontos percentuais.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "PORCENTAGEM - EXERCÍCIOS ENVOLVENDO, DESCONTO, ACRÉSCIMO, CONVERSÃO...",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=Ed8fS4TGee0",
+      "youtubeId": "Ed8fS4TGee0",
+      "duration": "32min",
+      "description": "Exercícios resolvidos: percentagens com descontos, acréscimos e conversões.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "regra-tres-proporcionalidade": [
+    {
+      "title": "RAZÃO E PROPORÇÃO (Parte 1): Propriedades e Conceitos | Matemática Básica - Aula 24",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=uIulBEk8gcM",
+      "youtubeId": "uIulBEk8gcM",
+      "duration": "23min",
+      "description": "Aula teórica: razões e proporções, conceitos e propriedades.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "REGRA DE TRÊS SIMPLES: Grandezas Proporcionais | Matemática Básica - Aula 26",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=alLifth7gxE",
+      "youtubeId": "alLifth7gxE",
+      "duration": "17min",
+      "description": "Aula teórica: grandezas direta e inversamente proporcionais e regra de três simples.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "REGRA DE TRÊS SIMPLES E COMPOSTA - QUESTÕES CONCURSO",
+      "instructor": "Professor em Casa - Felipe Cardoso",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=-THp5JmmSO8",
+      "youtubeId": "-THp5JmmSO8",
+      "duration": "16min",
+      "description": "Exercícios resolvidos: problemas de regra de três simples e composta.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "expressoes-algebricas": [
+    {
+      "title": "EXPRESSÕES ALGÉBRICAS - Aula 1 - Definição de expressões algébricas",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=i7MZpiRht2E",
+      "youtubeId": "i7MZpiRht2E",
+      "duration": "13min",
+      "description": "Aula teórica: o que é uma expressão algébrica e o papel das variáveis, com exemplos do dia a dia.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "ADIÇÃO, SUBTRAÇÃO E MULTIPLICAÇÃO DE POLINÔMIOS | RÁPIDO e FÁCIL ",
+      "instructor": "Dicasdemat Sandro Curió",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=N_oFTs1-mMg",
+      "youtubeId": "N_oFTs1-mMg",
+      "duration": "5min",
+      "description": "Aula teórica curta: adição, subtração e multiplicação de polinómios (propriedade distributiva).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "SIMPLIFICAÇÃO DE EXPRESSÕES ALGÉBRICAS",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=4-P_0p17sGM",
+      "youtubeId": "4-P_0p17sGM",
+      "duration": "20min",
+      "description": "Exercícios resolvidos: simplificação de expressões algébricas pela redução de termos semelhantes.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "produtos-notaveis": [
+    {
+      "title": "PRODUTOS NOTÁVEIS: Principais Casos | Matemática Básica - Aula 9",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=_3YQvVKbqn0",
+      "youtubeId": "_3YQvVKbqn0",
+      "duration": "19min",
+      "description": "Aula teórica: quadrado da soma, quadrado da diferença e diferença de quadrados.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "CASOS NOTÁVEIS DA MULTIPLICAÇÃO DE BINÓMIOS (8º ano - Portugal)",
+      "instructor": "Matemática em Casa",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=LvPKqJLMArE",
+      "youtubeId": "LvPKqJLMArE",
+      "duration": "4min",
+      "description": "Resumo animado de Portugal (8.º ano): os casos notáveis da multiplicação de binómios, com exemplos.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "PRODUTOS NOTÁVEIS (EXERCÍCIOS) 🔺TÓPICOS EM ÁLGEBRA (MÓDULO 2)",
+      "instructor": "Equaciona Com Paulo Pereira",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=yE8Mv7DAFps",
+      "youtubeId": "yE8Mv7DAFps",
+      "duration": "26min",
+      "description": "Exercícios resolvidos: lista de dez exercícios de produtos notáveis (casos notáveis).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "equacoes-1-grau": [
+    {
+      "title": "EQUAÇÃO DO 1º GRAU: Teoria e Interpretação | Matemática Básica - Aula 14",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=Tu08PYjt-2Q",
+      "youtubeId": "Tu08PYjt-2Q",
+      "duration": "28min",
+      "description": "Aula teórica: equação do 1.º grau, como a resolver e como interpretar a solução.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "EQUAÇÃO DO 1º GRAU #04 RESOLUÇÃO DE EXERCÍCIOS | MATEMÁTICA BÁSICA |",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=j6dy4VrsFvA",
+      "youtubeId": "j6dy4VrsFvA",
+      "duration": "26min",
+      "description": "Exercícios resolvidos: resolução passo a passo de equações do 1.º grau.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "EQUAÇÃO 1º GRAU COM PROBLEMAS #06 | RESOLUÇÃO DE PROBLEMAS Matemática Básica |",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=DINAMFileSE",
+      "youtubeId": "DINAMFileSE",
+      "duration": "28min",
+      "description": "Exercícios resolvidos: problemas do quotidiano traduzidos e resolvidos com equações do 1.º grau.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "inequacoes": [
+    {
+      "title": "Inequação do Primeiro Grau: Conceitos Iniciais (Aula 1 de 4)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=LsX-0I5w9UE",
+      "youtubeId": "LsX-0I5w9UE",
+      "duration": "16min",
+      "description": "Aula teórica: conceito de inequação do 1.º grau, regras de resolução e conjunto-solução.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Intervalos de Números Reais",
+      "instructor": "OS NÚMEROS DA INÊS",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=81LJcTB6Zzk",
+      "youtubeId": "81LJcTB6Zzk",
+      "duration": "8min",
+      "description": "Aula teórica de Portugal: intervalos de números reais em notação de intervalo, por condição e na reta numérica.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "INEQUAÇÕES DO 1º GRAU: EXERCÍCIOS #1",
+      "instructor": "Equaciona Com Paulo Pereira",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=Hoegx-nga1g",
+      "youtubeId": "Hoegx-nga1g",
+      "duration": "11min",
+      "description": "Exercícios resolvidos: resolução de várias inequações do 1.º grau.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "sistemas-equacoes": [
+    {
+      "title": "SISTEMAS DE EQUAÇÕES DO 1º GRAU: Método de Adição e Substituição | Matemática Básica - Aula 15",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=oT4k6bhB4Dk",
+      "youtubeId": "oT4k6bhB4Dk",
+      "duration": "21min",
+      "description": "Aula teórica: sistemas de duas equações do 1.º grau pelos métodos de substituição e de adição (redução).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "SISTEMA EQ. DO 1º GRAU - 6 QUESTÕES CONCURSO",
+      "instructor": "Professor em Casa - Felipe Cardoso",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=fRQvZsTkWsQ",
+      "youtubeId": "fRQvZsTkWsQ",
+      "duration": "24min",
+      "description": "Exercícios resolvidos: seis questões e problemas com sistemas de equações do 1.º grau.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "equacoes-2-grau": [
+    {
+      "title": "EQUAÇÃO DO 2º GRAU (Parte 1): Bhaskara e Soma e Produto | Matemática Básica - Aula 16",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=toAaUBwitFE",
+      "youtubeId": "toAaUBwitFE",
+      "duration": "27min",
+      "description": "Aula teórica: equação do 2.º grau, fórmula resolvente (no Brasil, «Bhaskara»), discriminante e soma e produto das raízes.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Resolução Equação do 2º Grau: Fórmula Resolvente",
+      "instructor": "OS NÚMEROS DA INÊS",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=kveFcea_CRk",
+      "youtubeId": "kveFcea_CRk",
+      "duration": "8min",
+      "description": "Aula teórica de Portugal: resolução de equações do 2.º grau completas com a fórmula resolvente.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "9 Questões Resolvidas de Equação do 2º grau",
+      "instructor": "Escola de Números com Thyago Araujo",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=RCvu9LeN_dQ",
+      "youtubeId": "RCvu9LeN_dQ",
+      "duration": "27min",
+      "description": "Exercícios resolvidos: nove questões de equações do 2.º grau, com fórmula resolvente, soma e produto e equações incompletas.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "fatorizacao": [
+    {
+      "title": "FATORAÇÃO RESUMÃO | FATOR COMUM , AGRUPAMENTO, TRINÔMIO QUADRADO E DIFERENÇA ENTRE DOIS QUADRADOS",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=hgr3iNJdLzE",
+      "youtubeId": "hgr3iNJdLzE",
+      "duration": "18min",
+      "description": "Aula teórica: casos de fatorização (fator comum em evidência, agrupamento, trinómio quadrado perfeito e diferença de quadrados).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "3 FORMAS DE FATORIZAR POLINÓMIOS (8º ano - Portugal)",
+      "instructor": "Matemática em Casa",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=jPirg1w1NU8",
+      "youtubeId": "jPirg1w1NU8",
+      "duration": "5min",
+      "description": "Resumo animado de Portugal (8.º ano): três formas de fatorizar polinómios, com fator comum e casos notáveis.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "FATORAÇÃO (EXERCÍCIOS) 🔺TÓPICOS EM ÁLGEBRA (MÓDULO 4)",
+      "instructor": "Equaciona Com Paulo Pereira",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=siyovPnRTug",
+      "youtubeId": "siyovPnRTug",
+      "duration": "23min",
+      "description": "Exercícios resolvidos: lista de exercícios de fatorização de expressões algébricas.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "introducao-funcoes": [
+    {
+      "title": "Funções: Noções Básicas (Aula 1 de 15)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=SPZqQ5qn3P0",
+      "youtubeId": "SPZqQ5qn3P0",
+      "duration": "27min",
+      "description": "Aula teórica: noção de função e conceitos básicos.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Funções: Domínio e Imagem Através do Gráfico (Aula 6 de 15)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=w13aeOGO3ZI",
+      "youtubeId": "w13aeOGO3ZI",
+      "duration": "13min",
+      "description": "Aula teórica: leitura do domínio e da imagem (em Portugal, contradomínio) a partir do gráfico de uma função.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "DOMÍNIO, CONTRADOMÍNIO e IMAGEM DA FUNÇÃO \\Prof. Gis/ - AULA 8",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=JBs07Iik6DQ",
+      "youtubeId": "JBs07Iik6DQ",
+      "duration": "19min",
+      "description": "Teoria e exercícios resolvidos: domínio, contradomínio e imagem (a «imagem» brasileira é o contradomínio em Portugal).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "funcao-afim": [
+    {
+      "title": "Função do Primeiro Grau (Função Afim): Conceitos Iniciais (Aula 1 de 9)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=hdMFlAv5GkU",
+      "youtubeId": "hdMFlAv5GkU",
+      "duration": "12min",
+      "description": "Aula teórica: conceitos iniciais da função afim (função do 1.º grau) e da função linear.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Função do Primeiro Grau (Função Afim): Coeficiente Angular e Coeficiente Linear (Aula 5 de 9)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=xDTd2a4NJ40",
+      "youtubeId": "xDTd2a4NJ40",
+      "duration": "26min",
+      "description": "Aula teórica: coeficiente angular (declive) e coeficiente linear (ordenada na origem) e o seu significado no gráfico.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Função do Primeiro Grau (Função Afim): Exercícios (Aula 3 de 9)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=yTfNuU2xrrc",
+      "youtubeId": "yTfNuU2xrrc",
+      "duration": "22min",
+      "description": "Exercícios resolvidos: questões sobre função afim, incluindo a determinação da expressão a partir de pontos.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "funcao-quadratica": [
+    {
+      "title": "FUNÇÃO DO 2º GRAU | FÁCIL E RÁPIDO",
+      "instructor": "Dicasdemat Sandro Curió",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=ZpW9Xb5iyt4",
+      "youtubeId": "ZpW9Xb5iyt4",
+      "duration": "21min",
+      "description": "Aula teórica: função quadrática e parábola (concavidade, zeros, vértice e eixo de simetria).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Questões Comentadas: Função do Segundo Grau (Função Quadrática) - Parte 1",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=6FD8cHk1mI4",
+      "youtubeId": "6FD8cHk1mI4",
+      "duration": "35min",
+      "description": "Exercícios resolvidos: questões de exame sobre função quadrática, comentadas passo a passo.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "FUNÇÃO DO 2º GRAU - MÁXIMOS E MÍNIMOS: EXERCÍCIOS 2",
+      "instructor": "Equaciona Com Paulo Pereira",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=dePo8CJ4uqs",
+      "youtubeId": "dePo8CJ4uqs",
+      "duration": "12min",
+      "description": "Exercícios resolvidos: máximos e mínimos da função quadrática a partir do vértice.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "interpretacao-graficos": [
+    {
+      "title": "Funções: Analisando o Gráfico de Funções (Aula 8 de 15)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=5aLsdGSxCM4",
+      "youtubeId": "5aLsdGSxCM4",
+      "duration": "18min",
+      "description": "Aula teórica: análise do gráfico de uma função (crescimento, decrescimento, zeros e sinal).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Questões Comentadas: Análise de Gráficos (Aula 9 de 15)",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=8sXnloWAU8s",
+      "youtubeId": "8sXnloWAU8s",
+      "duration": "34min",
+      "description": "Exercícios resolvidos: questões de exame sobre leitura e análise de gráficos de funções.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Interpretação de problemas: Como Resolver? Função Quadrática",
+      "instructor": "Matemática com Rafa Jesus - Tá Lembrando?",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=mWH8hS4U93E",
+      "youtubeId": "mWH8hS4U93E",
+      "duration": "11min",
+      "description": "Exercícios resolvidos: como interpretar e resolver um problema prático com função quadrática.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "organizacao-dados": [
+    {
+      "title": "FREQUÊNCIA ABSOLUTA E  FREQUÊNCIA RELATIVA",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=8D1lcpo8TMQ",
+      "youtubeId": "8D1lcpo8TMQ",
+      "duration": "22min",
+      "description": "Aula teórica: tabelas de frequências absolutas e relativas, com exemplos.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "GRÁFICOS ESTATÍSTICOS | ESTATÍSTICA",
+      "instructor": "Dicasdemat Sandro Curió",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=GDEkkbwvhNg",
+      "youtubeId": "GDEkkbwvhNg",
+      "duration": "14min",
+      "description": "Aula teórica: leitura de gráficos estatísticos (linhas, barras, colunas, circulares e outros).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "GRÁFICOS E TABELAS - SÓ QUESTÕES CONCURSO!!",
+      "instructor": "Professor em Casa - Felipe Cardoso",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=w04GL8KDc-0",
+      "youtubeId": "w04GL8KDc-0",
+      "duration": "11min",
+      "description": "Exercícios resolvidos: questões de interpretação de gráficos e tabelas.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "medidas-tendencia-central": [
+    {
+      "title": "MÉDIA, MODA E MEDIANA | MEDIDAS DE TENDÊNCIA CENTRAL   \\Prof. Gis/",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=GIzwKJL33_g",
+      "youtubeId": "GIzwKJL33_g",
+      "duration": "11min",
+      "description": "Aula teórica: média, moda e mediana, como se calculam e o que significam.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Matemática Básica - Aula 32 - Média Ponderada",
+      "instructor": "Professor Ferretto | ENEM e Vestibulares",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=o8fEcLAar0w",
+      "youtubeId": "o8fEcLAar0w",
+      "duration": "18min",
+      "description": "Aula teórica com exemplos: média aritmética ponderada, útil para dados em tabelas de frequências.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "MÉDIA, MODA E MEDIANA - QUESTÕES ENEM",
+      "instructor": "Professor em Casa - Felipe Cardoso",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=2cUa0wB5ieI",
+      "youtubeId": "2cUa0wB5ieI",
+      "duration": "17min",
+      "description": "Exercícios resolvidos: questões de exame sobre média, moda e mediana.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "medidas-dispersao": [
+    {
+      "title": "NOÇÕES DE ESTATÍSTICA : VARIÂNCIA E DESVIO PADRÃO (18/21)",
+      "instructor": "Equaciona Com Paulo Pereira",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=okczT8W1fag",
+      "youtubeId": "okczT8W1fag",
+      "duration": "11min",
+      "description": "Aula teórica: variância e desvio padrão (populacionais), conceito e cálculo com exemplos práticos.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Matemática A - 10º ano - Estatística: cálculo da variância e do desvio padrão",
+      "instructor": "As Explicações do Pontes",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=jsWd5b1TjPc",
+      "youtubeId": "jsWd5b1TjPc",
+      "duration": "11min",
+      "description": "Aula teórica de Portugal (Matemática A, 10.º ano): soma dos quadrados dos desvios, variância e desvio padrão.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "MEDIDAS DE DISPERSÃO: VARIÂNCIA E DESVIO PADRÃO 2",
+      "instructor": "Prof. MURAKAMI - MATEMÁTICA RAPIDOLA",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=OHEcOM6zryE",
+      "youtubeId": "OHEcOM6zryE",
+      "duration": "8min",
+      "description": "Exercícios resolvidos: cálculo passo a passo da variância e do desvio padrão.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "probabilidades": [
+    {
+      "title": "PROBABILIDADE",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=AZH67sWDW5w",
+      "youtubeId": "AZH67sWDW5w",
+      "duration": "22min",
+      "description": "Aula teórica: cálculo de probabilidades (casos favoráveis sobre casos possíveis) com exemplos do dia a dia.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "Lei de Laplace",
+      "instructor": "OS NÚMEROS DA INÊS",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=9S6TnR-GgXA",
+      "youtubeId": "9S6TnR-GgXA",
+      "duration": "10min",
+      "description": "Aula teórica de Portugal: regra de Laplace, tabelas de dupla entrada e diagramas em árvore.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "APRENDA PROBABILIDADE | EXERCÍCIOS",
+      "instructor": "Dicasdemat Sandro Curió",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=dmU8BE3dqYg",
+      "youtubeId": "dmU8BE3dqYg",
+      "duration": "16min",
+      "description": "Exercícios resolvidos: os principais tipos de exercícios de probabilidades.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "trigonometria-triangulo-retangulo": [
+    {
+      "title": "Razões Trigonométricas (seno, cosseno e tangente) - Trigonometria no Triângulo Retângulo",
+      "instructor": "Equaciona Com Paulo Pereira",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=4sTUs4ll3dI",
+      "youtubeId": "4sTUs4ll3dI",
+      "duration": "14min",
+      "description": "Aula teórica: seno, cosseno e tangente de um ângulo agudo no triângulo retângulo.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "TABELA TRIGONOMÉTRICA - ÂNGULOS NOTÁVEIS  SENO, COSSENO E TANGENTE EXERCÍCIOS|  \\Prof. Gis/",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=3sJwHnMuPr0",
+      "youtubeId": "3sJwHnMuPr0",
+      "duration": "12min",
+      "description": "Teoria e exercícios: tabela dos ângulos notáveis (30°, 45° e 60°) e aplicação do seno, cosseno e tangente.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "SENO, COSSENO E TANGENTE  COM EXERCÍCIOS PARA PRATICAR - TRIGONOMETRIA NO TRIÂNGULO RETÂNGULO",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=dqmPSrDMXMY",
+      "youtubeId": "dqmPSrDMXMY",
+      "duration": "34min",
+      "description": "Exercícios resolvidos: cálculo de lados e ângulos em triângulos retângulos com seno, cosseno e tangente.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "circulo-trigonometrico": [
+    {
+      "title": "TRIGONOMETRIA | CÍRCULO TRIGONOMÉTRICO SENO E COSSENO",
+      "instructor": "Dicasdemat Sandro Curió",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=OPsqOAgxR4g",
+      "youtubeId": "OPsqOAgxR4g",
+      "duration": "13min",
+      "description": "Aula teórica: círculo trigonométrico, graus e radianos e leitura do seno e do cosseno.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "RELAÇÃO FUNDAMENTAL DA TRIGONOMETRIA - DEMONSTRAÇÃO E EXERCÍCIOS",
+      "instructor": "Gis com Giz",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=DLAI0CAJn6E",
+      "youtubeId": "DLAI0CAJn6E",
+      "duration": "28min",
+      "description": "Teoria e exercícios resolvidos: fórmula fundamental da trigonometria (sen²x + cos²x = 1) e relações derivadas.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "REDUÇÃO AO PRIMEIRO QUADRANTE | TRIGONOMETRIA",
+      "instructor": "Dicasdemat Sandro Curió",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=isbQRBIFdJY",
+      "youtubeId": "isbQRBIFdJY",
+      "duration": "14min",
+      "description": "Exercícios resolvidos: redução ao 1.º quadrante (ângulos associados) do seno e do cosseno.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "funcoes-trigonometricas": [
+    {
+      "title": "A FUNÇÃO SENO (GRÁFICO, DOMÍNIO, IMAGEM, PERÍODO E PARIDADE) (AULA 13/24)",
+      "instructor": "Equaciona Com Paulo Pereira",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=o0xUiH93siU",
+      "youtubeId": "o0xUiH93siU",
+      "duration": "9min",
+      "description": "Aula teórica: função seno (gráfico, domínio, contradomínio, período e paridade).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "FUNÇÃO SENO E COSSENO (EXERCÍCIOS: IMAGEM E PERÍODO) (AULA 15/24)",
+      "instructor": "Equaciona Com Paulo Pereira",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=8x76A_XDhRE",
+      "youtubeId": "8x76A_XDhRE",
+      "duration": "10min",
+      "description": "Exercícios resolvidos: contradomínio (imagem) e período de funções do tipo a + b·sen(cx + d) e a + b·cos(cx + d).",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    },
+    {
+      "title": "EQUAÇÕES TRIGONOMÉTRICAS | RÁPIDO e FÁCIL",
+      "instructor": "Dicasdemat Sandro Curió",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=zdk-_jwJf4U",
+      "youtubeId": "zdk-_jwJf4U",
+      "duration": "11min",
+      "description": "Exercícios resolvidos: equações trigonométricas simples.",
+      "is_free": true,
+      "verified_at": "2026-12-10"
+    }
+  ]
+}

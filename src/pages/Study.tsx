@@ -37,6 +37,7 @@ function Trail() {
                   const p = getProgress(progress, t.id)
                   const s = stats[t.id]
                   const nq = QUESTIONS.filter((q) => q.topic_id === t.id).length
+                  const nv = VIDEOS[t.id]?.length ?? 0
                   return (
                     <a key={t.id} href={`#/estudar/${t.id}`} className="flex items-center gap-3 py-3 hover:bg-slate-50">
                       {p.status === 'completed' || p.status === 'review' ? <CheckCircle2 className="shrink-0 text-emerald-500" size={20} /> : <Circle className={cx('shrink-0', p.status === 'started' ? 'text-sky-500' : 'text-slate-300')} size={20} />}
@@ -47,6 +48,7 @@ function Trail() {
                       <div className="hidden gap-1.5 sm:flex">
                         <Badge className={STATUS_COLOR[p.status]}>{STATUS_LABEL[p.status]}</Badge>
                         {s.mastery !== 'sem-dados' && <Badge className={MASTERY_COLOR[s.mastery]}>{pct(s.accuracy)}</Badge>}
+                        {nv > 0 && <Badge>{nv} vídeos</Badge>}
                         <Badge>{nq} questões</Badge>
                       </div>
                     </a>
@@ -65,14 +67,65 @@ function Section({ title, children }: { title: string; children: React.ReactNode
   return <section className="space-y-2"><h3 className="font-semibold">{title}</h3>{children}</section>
 }
 
+/** Player do YouTube com a lista de videoaulas do assunto (teoria primeiro, depois exercícios). */
+function VideoPlayer({ topicId, nQuestions }: { topicId: string; nQuestions: number }) {
+  const videos = VIDEOS[topicId] ?? []
+  const [vi, setVi] = useState(0)
+  if (!videos.length) {
+    return (
+      <Section title="Videoaula">
+        <div className="space-y-2 text-sm">
+          <p className="flex items-center gap-2 text-amber-700"><AlertTriangle size={16} /> Ainda não há videoaula verificada para este assunto.</p>
+          {searchLinks(topicId).map((l) => (
+            <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-indigo-600 hover:underline"><ExternalLink size={14} /> {l.title}</a>
+          ))}
+        </div>
+      </Section>
+    )
+  }
+  const v = videos[Math.min(vi, videos.length - 1)]
+  return (
+    <Section title={videos.length > 1 ? `Videoaulas (${videos.length})` : 'Videoaula'}>
+      <p className="text-xs text-slate-500">
+        Vê a aula, lê a teoria e depois resolve os exercícios.{' '}
+        {nQuestions > 0 && <button className="text-indigo-600 hover:underline" onClick={() => document.getElementById('exercicios')?.scrollIntoView({ behavior: 'smooth' })}>Ir para os {nQuestions} exercícios ↓</button>}
+      </p>
+      {v.youtubeId ? (
+        <div className="aspect-video overflow-hidden rounded-xl bg-black">
+          <iframe key={v.youtubeId} className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}?rel=0`} title={v.title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+        </div>
+      ) : null}
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+        <PlayCircle size={16} className="text-indigo-600" /><span className="font-medium">{v.title}</span>
+        <span className="text-slate-500">· {v.instructor}{v.duration ? ` · ${v.duration}` : ''}</span>
+        <a href={v.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-indigo-600 hover:underline">abrir no YouTube <ExternalLink size={12} /></a>
+      </div>
+      {v.description && <p className="text-xs text-slate-500">{v.description}</p>}
+      {videos.length > 1 && (
+        <div className="grid gap-2 pt-1 sm:grid-cols-2">
+          {videos.map((x, i) => (
+            <button key={x.url} onClick={() => setVi(i)} className={cx('flex items-center gap-3 rounded-xl border p-2 text-left', i === vi ? 'border-indigo-400 bg-indigo-50' : 'border-slate-200 hover:bg-slate-50')}>
+              {x.youtubeId && <img src={`https://i.ytimg.com/vi/${x.youtubeId}/mqdefault.jpg`} alt="" loading="lazy" className="h-14 w-24 shrink-0 rounded-md bg-slate-100 object-cover" />}
+              <div className="min-w-0">
+                <div className="line-clamp-2 text-xs font-medium">{i + 1}. {x.title}</div>
+                <div className="text-[11px] text-slate-500">{x.instructor}{x.duration ? ` · ${x.duration}` : ''}</div>
+              </div>
+            </button>
+          ))}
+        </div>
+      )}
+    </Section>
+  )
+}
+
 function TopicPage({ topicId }: { topicId: string }) {
   const { progress, setProgress, addTime, recordAnswer, rate, answers, logs } = useStore()
   const topic = topicById(topicId)!
   const th = THEORY[topicId]
   const p = getProgress(progress, topicId)
   const stats = topicStats(answers, logs, progress).find((s) => s.topic.id === topicId)!
-  const questions = QUESTIONS.filter((q) => q.topic_id === topicId).slice(0, 10)
-  const videos = VIDEOS[topicId] ?? []
+  const questions = QUESTIONS.filter((q) => q.topic_id === topicId)
   const [qi, setQi] = useState(0)
   const [answered, setAnswered] = useState<Record<string, boolean>>({})
 
@@ -124,29 +177,7 @@ function TopicPage({ topicId }: { topicId: string }) {
       </Card>
 
       <Card>
-        <Section title="Videoaula">
-          {videos.length ? videos.map((v) => (
-            <div key={v.url} className="space-y-2">
-              {v.youtubeId ? (
-                <div className="aspect-video overflow-hidden rounded-xl bg-black">
-                  <iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`} title={v.title} allowFullScreen />
-                </div>
-              ) : null}
-              <div className="flex flex-wrap items-center gap-2 text-sm">
-                <PlayCircle size={16} className="text-indigo-600" /><span className="font-medium">{v.title}</span>
-                <span className="text-slate-500">· {v.instructor} · {v.platform}{v.duration ? ` · ${v.duration}` : ''} · {v.is_free ? 'gratuita' : 'paga'} · verificado em {v.verified_at}</span>
-                <a href={v.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-indigo-600 hover:underline">abrir <ExternalLink size={12} /></a>
-              </div>
-            </div>
-          )) : (
-            <div className="space-y-2 text-sm">
-              <p className="flex items-center gap-2 text-amber-700"><AlertTriangle size={16} /> Ainda não há videoaula verificada para este assunto.</p>
-              {searchLinks(topicId).map((l) => (
-                <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-indigo-600 hover:underline"><ExternalLink size={14} /> {l.title}</a>
-              ))}
-            </div>
-          )}
-        </Section>
+        <VideoPlayer key={topicId} topicId={topicId} nQuestions={questions.length} />
       </Card>
 
       <Card className="space-y-6 leading-relaxed">
@@ -184,6 +215,7 @@ function TopicPage({ topicId }: { topicId: string }) {
       </Card>
 
       <Card>
+        <div id="exercicios" className="scroll-mt-4" />
         <Section title={`Exercícios de fixação (${questions.length} questões reais)`}>
           {questions.length === 0 ? (
             <Empty>Ainda não existem questões reais verificadas cadastradas para este assunto. As questões nunca são inventadas — ver <code>content/QUESTOES.md</code> para adicionar.</Empty>

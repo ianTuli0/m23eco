@@ -24,8 +24,10 @@ Stack: React 18, TypeScript, Vite, Tailwind CSS 4, lucide-react, Supabase (Auth 
 ## Organização
 
 ```
-content/topics.json        trilha: 5 módulos, 23 assuntos, fases de revisão
+content/topics.json        trilha: 6 módulos, 26 assuntos, fases de revisão
 content/questions.json     banco de questões reais (ver content/QUESTOES.md)
+public/questions/          figuras das questões (uma pasta por questão)
+scripts/validate-questions.mjs  validador do banco (npm run check:content)
 content/videos.json        videoaulas verificadas por assunto
 src/content/theory.ts      teoria, fórmulas, exemplos, erros comuns de cada assunto
 src/lib/store.tsx          dados do utilizador (Supabase) + FSRS
@@ -63,14 +65,14 @@ Os conteúdos seguem a ordem pedagógica do calendário de referência (set 2026
 - **Divisão do tempo**: 70% do tempo diário vai para conteúdo novo e 30% para revisões.
 - **Festas**: de 24/dez a 1/jan a carga cai para 40%, mas as revisões continuam.
 - **Prazo**: o conteúdo novo tem de acabar até 31 de março; abril é só reta final. Se não couber, o app diz quantas horas por dia são precisas.
-- **Estados**: planeado, iniciado, concluído e em revisão. "Atrasado" quer dizer que o mês de referência já passou e o assunto ainda não foi concluído. Uma aula nunca fica concluída só porque a data passou.
+- **Estados**: planeado, iniciado, concluído e em revisão, marcados à mão no Calendário ou na página do assunto. Uma aula nunca fica concluída só porque a data passou.
 - **Reagendar**: cada assunto pode ser reagendado manualmente.
 
 ## Estado do conteúdo
 
 | Item | Estado |
 |---|---|
-| Teoria dos 23 assuntos | Escrita e auditada: todas as contas foram refeitas em Node e foram corrigidas 23 imprecisões |
-| Cartões de fórmulas | 62, gerados a partir da teoria |
-| Videoaulas | Nenhuma verificada ainda. Cada assunto mostra links de pesquisa reais no canal do Professor Ferretto e na Khan Academy. Para fixar um vídeo, acrescentar em `content/videos.json` (campos: title, instructor, platform, url, youtubeId, duration, is_free, verified_at) |
-| Questões reais | Nenhuma cadastrada ainda. Exercícios e simulados mostram o aviso "sem questões". Ver `content/QUESTOES.md` |
+| Teoria dos 26 assuntos | Escrita e auditada. Os 23 assuntos iniciais tiveram as contas refeitas em Node e 23 imprecisões corrigidas. O módulo 6 (Trigonometria) foi acrescentado depois, com as contas conferidas |
+| Cartões de fórmulas | 81, gerados a partir da teoria |
+| Videoaulas | 74 vídeos do YouTube (2 a 3 por assunto: teoria primeiro, depois exercícios), todos confirmados por oEmbed (existem e podem ser incorporados). Canais principais: Professor Ferretto, Gis com Giz, Dicasdemat Sandro Curió, Equaciona Com Paulo Pereira, mais alguns canais de Portugal. Ficam em `content/videos.json` |
+| Questões reais | 297 (10 a 13 por assunto): 189 do ENEM/INEP (2009–2025, Caderno 7 Azul) e 108 do IAVE/GAVE (Provas Finais 92, Exames 23, 635 e 835, Testes Intermédios). 244 são de escolha múltipla (entram nos simulados) e 53 de resposta aberta. 105 têm figura. Respostas do gabarito ou dos critérios oficiais; todas as resoluções foram refeitas. Ver `content/QUESTOES.md` |

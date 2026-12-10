@@ -43,7 +43,7 @@ export default function Dashboard() {
             </div>
           </div>
         ) : nextItem ? (
-          <p className="text-sm">Sem dificuldades detetadas ainda. Hoje o plano sugere: <a className="font-semibold text-indigo-700 hover:underline" href={`#/estudar/${nextItem.topic.id}`}>{nextItem.topic.title}</a>{nextItem.late && ' (atrasado face ao calendário de referência)'}.</p>
+          <p className="text-sm">Sem dificuldades detetadas ainda. Hoje o plano sugere: <a className="font-semibold text-indigo-700 hover:underline" href={`#/estudar/${nextItem.topic.id}`}>{nextItem.topic.title}</a>.</p>
         ) : <p className="text-sm">Todo o conteúdo novo está concluído. Foco em revisões e simulados!</p>}
         <div className="mt-4 flex flex-wrap gap-2">
           {(lastTopic ?? nextItem?.topic) && (

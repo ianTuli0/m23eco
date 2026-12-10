@@ -3,7 +3,7 @@ import { AlertTriangle, CalendarClock, CheckCircle2, Flag } from 'lucide-react'
 import { REVIEW_PHASES } from '../content'
 import { buildPlan } from '../lib/analytics'
 import { getProgress, useStore, type Status } from '../lib/store'
-import { Badge, Button, Card, PageTitle, cx } from '../components/ui'
+import { Button, Card, PageTitle, cx } from '../components/ui'
 import { STATUS_COLOR, STATUS_LABEL } from './Study'
 
 const MONTHS = ['2026-09', '2026-10', '2026-11', '2026-12', '2027-01', '2027-02', '2027-03', '2027-04']
@@ -20,8 +20,6 @@ export default function Calendar() {
   const [hours, setHours] = useState(String(profile!.hours_per_day))
   const [days, setDays] = useState(String(profile!.study_days_per_week))
   const [editing, setEditing] = useState<string | null>(null)
-
-  const late = plan.items.filter((i) => i.late && i.status !== 'completed' && i.status !== 'review')
 
   return (
     <div className="space-y-6">
@@ -43,7 +41,6 @@ export default function Calendar() {
         ) : (
           <p className="flex items-center gap-2 text-sm text-rose-700"><AlertTriangle size={16} /> Ao ritmo atual só terminas a {fmt(plan.finish)}. Precisas de cerca de {plan.neededHoursPerDay.toFixed(1)} h/dia para acabar até 31 de março.</p>
         )}
-        {late.length > 0 && <p className="text-sm text-amber-700">{late.length} assunto(s) atrasado(s) em relação ao calendário de referência. O plano já os redistribuiu a partir de hoje, mantendo a ordem pedagógica.</p>}
       </Card>
 
       {MONTHS.map((ym) => {
@@ -58,11 +55,10 @@ export default function Calendar() {
               {items.map((i) => {
                 const p = getProgress(progress, i.topic.id)
                 return (
-                  <div key={i.topic.id} className={cx('flex flex-wrap items-center gap-3 rounded-xl border p-3', i.late && p.status !== 'completed' && p.status !== 'review' ? 'border-amber-300 bg-amber-50/50' : 'border-slate-200')}>
+                  <div key={i.topic.id} className="flex flex-wrap items-center gap-3 rounded-xl border border-slate-200 p-3">
                     <div className="w-28 text-xs text-slate-500">{i.status === 'completed' || i.status === 'review' ? `feito ${fmt(i.end)}` : `${fmt(i.start)} → ${fmt(i.end)}`}</div>
                     <a href={`#/estudar/${i.topic.id}`} className="min-w-0 flex-1 text-sm font-medium hover:underline">{i.topic.title}<span className="ml-2 text-xs font-normal text-slate-400">{i.topic.moduleTitle} · ~{i.topic.hours} h</span></a>
                     <div className="flex flex-wrap items-center gap-1.5">
-                      {i.late && p.status !== 'completed' && p.status !== 'review' && <Badge className="bg-amber-100 text-amber-800">Atrasado</Badge>}
                       <select value={p.status} onChange={(e) => setProgress(i.topic.id, { status: e.target.value as Status })} className={cx('rounded-full px-2 py-0.5 text-xs font-medium', STATUS_COLOR[p.status])}>
                         {(Object.keys(STATUS_LABEL) as Status[]).map((s) => <option key={s} value={s}>{STATUS_LABEL[s]}</option>)}
                       </select>

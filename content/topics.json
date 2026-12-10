@@ -14,14 +14,54 @@
       "order_index": 1,
       "reference_period": "2026-09",
       "topics": [
-        { "id": "inteiros-decimais", "title": "Números inteiros e decimais", "description": "Conjuntos numéricos, reta numérica, regras de sinais, operações com decimais.", "order_index": 1 },
-        { "id": "ordem-operacoes", "title": "Operações básicas e ordem das operações", "description": "As quatro operações, prioridade das operações, parênteses e expressões numéricas.", "order_index": 2 },
-        { "id": "fracoes", "title": "Frações", "description": "Conceito de fração, frações equivalentes, simplificação, comparação e operações com frações.", "order_index": 3 },
-        { "id": "potencias", "title": "Potências", "description": "Potenciação, propriedades das potências, expoente zero e negativo.", "order_index": 4 },
-        { "id": "raizes", "title": "Raízes quadradas e radiciação", "description": "Raiz quadrada, raiz cúbica, propriedades, simplificação de radicais.", "order_index": 5 },
-        { "id": "notacao-cientifica", "title": "Notação científica", "description": "Escrita, comparação e operações com números em notação científica.", "order_index": 6 },
-        { "id": "percentagens", "title": "Percentagens", "description": "Cálculo percentual, aumentos e descontos, variação percentual, percentagens sucessivas.", "order_index": 7 },
-        { "id": "regra-tres-proporcionalidade", "title": "Regra de três e proporcionalidade", "description": "Razões e proporções, proporcionalidade direta e inversa, regra de três simples e composta.", "order_index": 8 }
+        {
+          "id": "inteiros-decimais",
+          "title": "Números inteiros e decimais",
+          "description": "Conjuntos numéricos, reta numérica, regras de sinais, operações com decimais.",
+          "order_index": 1
+        },
+        {
+          "id": "ordem-operacoes",
+          "title": "Operações básicas e ordem das operações",
+          "description": "As quatro operações, prioridade das operações, parênteses e expressões numéricas.",
+          "order_index": 2
+        },
+        {
+          "id": "fracoes",
+          "title": "Frações",
+          "description": "Conceito de fração, frações equivalentes, simplificação, comparação e operações com frações.",
+          "order_index": 3
+        },
+        {
+          "id": "potencias",
+          "title": "Potências",
+          "description": "Potenciação, propriedades das potências, expoente zero e negativo.",
+          "order_index": 4
+        },
+        {
+          "id": "raizes",
+          "title": "Raízes quadradas e radiciação",
+          "description": "Raiz quadrada, raiz cúbica, propriedades, simplificação de radicais.",
+          "order_index": 5
+        },
+        {
+          "id": "notacao-cientifica",
+          "title": "Notação científica",
+          "description": "Escrita, comparação e operações com números em notação científica.",
+          "order_index": 6
+        },
+        {
+          "id": "percentagens",
+          "title": "Percentagens",
+          "description": "Cálculo percentual, aumentos e descontos, variação percentual, percentagens sucessivas.",
+          "order_index": 7
+        },
+        {
+          "id": "regra-tres-proporcionalidade",
+          "title": "Regra de três e proporcionalidade",
+          "description": "Razões e proporções, proporcionalidade direta e inversa, regra de três simples e composta.",
+          "order_index": 8
+        }
       ]
     },
     {
@@ -31,11 +71,36 @@
       "order_index": 2,
       "reference_period": "2026-10",
       "topics": [
-        { "id": "expressoes-algebricas", "title": "Expressões algébricas e simplificação", "description": "Monómios, polinómios, termos semelhantes, propriedade distributiva, simplificação.", "order_index": 1 },
-        { "id": "produtos-notaveis", "title": "Produtos notáveis", "description": "Quadrado da soma, quadrado da diferença, diferença de quadrados.", "order_index": 2 },
-        { "id": "equacoes-1-grau", "title": "Equações do 1.º grau", "description": "Resolução de equações do 1.º grau e problemas com equações.", "order_index": 3 },
-        { "id": "inequacoes", "title": "Inequações e reta numérica", "description": "Inequações do 1.º grau, intervalos de números reais, representação na reta numérica.", "order_index": 4 },
-        { "id": "sistemas-equacoes", "title": "Sistemas de equações", "description": "Sistemas de duas equações do 1.º grau: substituição, adição/redução, problemas.", "order_index": 5 }
+        {
+          "id": "expressoes-algebricas",
+          "title": "Expressões algébricas e simplificação",
+          "description": "Monómios, polinómios, termos semelhantes, propriedade distributiva, simplificação.",
+          "order_index": 1
+        },
+        {
+          "id": "produtos-notaveis",
+          "title": "Produtos notáveis",
+          "description": "Quadrado da soma, quadrado da diferença, diferença de quadrados.",
+          "order_index": 2
+        },
+        {
+          "id": "equacoes-1-grau",
+          "title": "Equações do 1.º grau",
+          "description": "Resolução de equações do 1.º grau e problemas com equações.",
+          "order_index": 3
+        },
+        {
+          "id": "inequacoes",
+          "title": "Inequações e reta numérica",
+          "description": "Inequações do 1.º grau, intervalos de números reais, representação na reta numérica.",
+          "order_index": 4
+        },
+        {
+          "id": "sistemas-equacoes",
+          "title": "Sistemas de equações",
+          "description": "Sistemas de duas equações do 1.º grau: substituição, adição/redução, problemas.",
+          "order_index": 5
+        }
       ]
     },
     {
@@ -45,10 +110,30 @@
       "order_index": 3,
       "reference_period": "2026-11",
       "topics": [
-        { "id": "equacoes-2-grau", "title": "Equações do 2.º grau", "description": "Equações completas e incompletas, fórmula resolvente, discriminante, soma e produto das raízes, problemas.", "order_index": 1 },
-        { "id": "fatorizacao", "title": "Fatorização", "description": "Fator comum, casos notáveis, fatorização de trinómios do 2.º grau, lei do anulamento do produto.", "order_index": 2 },
-        { "id": "introducao-funcoes", "title": "Introdução às funções", "description": "Conceito de função, domínio, contradomínio, leitura de gráficos.", "order_index": 3 },
-        { "id": "funcao-afim", "title": "Função afim", "description": "Função afim e linear, declive, ordenada na origem, representação gráfica, zero.", "order_index": 4 }
+        {
+          "id": "equacoes-2-grau",
+          "title": "Equações do 2.º grau",
+          "description": "Equações completas e incompletas, fórmula resolvente, discriminante, soma e produto das raízes, problemas.",
+          "order_index": 1
+        },
+        {
+          "id": "fatorizacao",
+          "title": "Fatorização",
+          "description": "Fator comum, casos notáveis, fatorização de trinómios do 2.º grau, lei do anulamento do produto.",
+          "order_index": 2
+        },
+        {
+          "id": "introducao-funcoes",
+          "title": "Introdução às funções",
+          "description": "Conceito de função, domínio, contradomínio, leitura de gráficos.",
+          "order_index": 3
+        },
+        {
+          "id": "funcao-afim",
+          "title": "Função afim",
+          "description": "Função afim e linear, declive, ordenada na origem, representação gráfica, zero.",
+          "order_index": 4
+        }
       ]
     },
     {
@@ -58,8 +143,18 @@
       "order_index": 4,
       "reference_period": "2026-12",
       "topics": [
-        { "id": "funcao-quadratica", "title": "Função quadrática e parábola", "description": "Gráfico da função quadrática, concavidade, zeros, vértice, eixo de simetria, máximos e mínimos.", "order_index": 1 },
-        { "id": "interpretacao-graficos", "title": "Interpretação de gráficos e problemas práticos", "description": "Leitura e interpretação de gráficos de funções em contextos reais, problemas de otimização simples.", "order_index": 2 }
+        {
+          "id": "funcao-quadratica",
+          "title": "Função quadrática e parábola",
+          "description": "Gráfico da função quadrática, concavidade, zeros, vértice, eixo de simetria, máximos e mínimos.",
+          "order_index": 1
+        },
+        {
+          "id": "interpretacao-graficos",
+          "title": "Interpretação de gráficos e problemas práticos",
+          "description": "Leitura e interpretação de gráficos de funções em contextos reais, problemas de otimização simples.",
+          "order_index": 2
+        }
       ]
     },
     {
@@ -69,18 +164,86 @@
       "order_index": 5,
       "reference_period": "2027-02",
       "topics": [
-        { "id": "organizacao-dados", "title": "Organização e interpretação de dados", "description": "Tabelas de frequências, gráficos estatísticos (barras, circulares, histogramas), interpretação.", "order_index": 1 },
-        { "id": "medidas-tendencia-central", "title": "Média, mediana e moda", "description": "Média aritmética, média ponderada, mediana e moda.", "order_index": 2 },
-        { "id": "medidas-dispersao", "title": "Variância e desvio padrão", "description": "Amplitude, variância e desvio padrão; interpretação da dispersão.", "order_index": 3 },
-        { "id": "probabilidades", "title": "Probabilidades básicas", "description": "Experiências aleatórias, espaço amostral, acontecimentos, regra de Laplace, acontecimento contrário.", "order_index": 4 }
+        {
+          "id": "organizacao-dados",
+          "title": "Organização e interpretação de dados",
+          "description": "Tabelas de frequências, gráficos estatísticos (barras, circulares, histogramas), interpretação.",
+          "order_index": 1
+        },
+        {
+          "id": "medidas-tendencia-central",
+          "title": "Média, mediana e moda",
+          "description": "Média aritmética, média ponderada, mediana e moda.",
+          "order_index": 2
+        },
+        {
+          "id": "medidas-dispersao",
+          "title": "Variância e desvio padrão",
+          "description": "Amplitude, variância e desvio padrão; interpretação da dispersão.",
+          "order_index": 3
+        },
+        {
+          "id": "probabilidades",
+          "title": "Probabilidades básicas",
+          "description": "Experiências aleatórias, espaço amostral, acontecimentos, regra de Laplace, acontecimento contrário.",
+          "order_index": 4
+        }
+      ]
+    },
+    {
+      "id": "m6-trigonometria",
+      "title": "Trigonometria",
+      "description": "Razões trigonométricas no triângulo retângulo, radianos e círculo trigonométrico, funções e equações trigonométricas.",
+      "order_index": 6,
+      "reference_period": "2027-03",
+      "topics": [
+        {
+          "id": "trigonometria-triangulo-retangulo",
+          "title": "Trigonometria no triângulo retângulo",
+          "description": "Seno, cosseno e tangente de um ângulo agudo, ângulos notáveis (30°, 45°, 60°), Teorema de Pitágoras, problemas de alturas e distâncias.",
+          "order_index": 1
+        },
+        {
+          "id": "circulo-trigonometrico",
+          "title": "Radianos e círculo trigonométrico",
+          "description": "Graus e radianos, círculo trigonométrico, sinais por quadrante, fórmula fundamental sen²x + cos²x = 1, ângulos associados.",
+          "order_index": 2
+        },
+        {
+          "id": "funcoes-trigonometricas",
+          "title": "Funções e equações trigonométricas",
+          "description": "Funções seno, cosseno e tangente: período, amplitude, contradomínio; modelação de fenómenos periódicos; equações trigonométricas simples.",
+          "order_index": 3
+        }
       ]
     }
   ],
   "review_phases": [
-    { "id": "rev-dez", "title": "Revisão de apontamentos, exercícios de maior dificuldade e teste de revisão geral", "reference_period": "2026-12", "note": "Prever semana mais leve no período de festas (24 dez – 1 jan), sem interromper as revisões." },
-    { "id": "consolidacao-jan", "title": "Consolidação: frações, potências, percentagens, equações, sistemas, funções, gráficos, 2.º grau; 1.º mini-simulado; correção de erros; identificação de matérias a reforçar", "reference_period": "2027-01" },
-    { "id": "teste-fev", "title": "Teste de revisão de estatística e probabilidades", "reference_period": "2027-02" },
-    { "id": "revisao-mar", "title": "Revisão e aprofundamento de todos os conteúdos; exercícios mistos; reforço dos conteúdos com menor aproveitamento", "reference_period": "2027-03" },
-    { "id": "reta-final-abr", "title": "Reta final: revisão geral, fórmulas, questões reais de provas anteriores, simulados completos e cronometrados, análise de erros, revisões espaçadas", "reference_period": "2027-04" }
+    {
+      "id": "rev-dez",
+      "title": "Revisão de apontamentos, exercícios de maior dificuldade e teste de revisão geral",
+      "reference_period": "2026-12",
+      "note": "Prever semana mais leve no período de festas (24 dez – 1 jan), sem interromper as revisões."
+    },
+    {
+      "id": "consolidacao-jan",
+      "title": "Consolidação: frações, potências, percentagens, equações, sistemas, funções, gráficos, 2.º grau; 1.º mini-simulado; correção de erros; identificação de matérias a reforçar",
+      "reference_period": "2027-01"
+    },
+    {
+      "id": "teste-fev",
+      "title": "Teste de revisão de estatística e probabilidades",
+      "reference_period": "2027-02"
+    },
+    {
+      "id": "revisao-mar",
+      "title": "Revisão e aprofundamento de todos os conteúdos; exercícios mistos; reforço dos conteúdos com menor aproveitamento",
+      "reference_period": "2027-03"
+    },
+    {
+      "id": "reta-final-abr",
+      "title": "Reta final: revisão geral, fórmulas, questões reais de provas anteriores, simulados completos e cronometrados, análise de erros, revisões espaçadas",
+      "reference_period": "2027-04"
+    }
   ]
 }

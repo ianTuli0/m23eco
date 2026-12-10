@@ -4,7 +4,7 @@ import { MODULES, QUESTIONS, TOPICS, topicById, type Difficulty, type Question }
 import { fmtDuration, pct, selectSimQuestions } from '../lib/analytics'
 import { Rating, useStore, type SimAnswer, type Simulation } from '../lib/store'
 import { Badge, Bar, Button, Card, Empty, PageTitle, Stat, cx } from '../components/ui'
-import { DIFF_LABEL, SourceLine } from '../components/QuestionView'
+import { DIFF_LABEL, OptionBody, RichText, SourceLine } from '../components/QuestionView'
 
 type Mode = 'assunto' | 'misto' | 'geral'
 interface Running { title: string; mode: Mode; questions: Question[]; limit: number | null; started: number }
@@ -164,11 +164,11 @@ function Exam({ run, onFinish }: { run: Running; onFinish: (s: Simulation) => vo
           <button onClick={() => setFlag({ ...flag, [q.id]: !flag[q.id] })} className={cx('flex items-center gap-1 text-xs', flag[q.id] ? 'text-amber-600' : 'text-slate-400')}><Bookmark size={14} /> {flag[q.id] ? 'Marcada para rever' : 'Marcar para rever'}</button>
         </div>
         <div className="text-xs text-slate-400">{q.institution} · {q.exam_year}</div>
-        <p className="whitespace-pre-line leading-relaxed">{q.statement}</p>
+        <RichText text={q.statement} className="leading-relaxed" />
         <div className="space-y-2">
           {q.options?.map((o) => (
             <button key={o.label} onClick={() => setSel({ ...sel, [q.id]: o.label })} className={cx('flex w-full gap-3 rounded-xl border p-3 text-left text-sm', sel[q.id] === o.label ? 'border-indigo-400 bg-indigo-50' : 'border-slate-200 hover:bg-slate-50')}>
-              <span className="font-semibold">{o.label})</span><span className="whitespace-pre-line">{o.text}</span>
+              <span className="font-semibold">{o.label})</span><OptionBody o={o} />
             </button>
           ))}
         </div>
@@ -214,8 +214,8 @@ function Result({ sim, onBack }: { sim: Simulation; onBack: () => void }) {
               <summary className="cursor-pointer text-sm"><span className="font-medium">{k + 1}.</span> {a.is_correct ? '✓ Certa' : a.selected ? `✗ Respondeste ${a.selected}, certa ${q.correct_answer}` : `— Em branco, certa ${q.correct_answer}`} <span className="text-xs text-slate-400">· {topicById(q.topic_id)?.title}</span></summary>
               <div className="mt-3 space-y-2 text-sm">
                 <SourceLine q={q} />
-                <p className="whitespace-pre-line">{q.statement}</p>
-                <div className="rounded-lg bg-slate-50 p-3 whitespace-pre-line">{q.explanation}</div>
+                <RichText text={q.statement} />
+                <RichText text={q.explanation} className="rounded-lg bg-slate-50 p-3" />
               </div>
             </details>
           )

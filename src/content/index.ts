@@ -13,7 +13,8 @@ export interface Question {
   topic_id: string
   type: 'multipla' | 'aberta'
   statement: string            // enunciado (vazio se reproduction = 'link')
-  options?: { label: string; text: string }[]
+  options?: { label: string; text: string; image?: string }[] // image: /questions/<id>/<letra>.png
+  // statement e explanation aceitam figuras em linha própria: ![figura](/questions/<id>/1.png)
   correct_answer: string       // letra (múltipla) ou resposta esperada (aberta)
   explanation: string          // resolução comentada
   source_name: string          // ex.: "Prova Final de Matemática 3.º Ciclo, 1.ª fase"
@@ -31,6 +32,7 @@ export interface Card { id: string; topicId: string; front: string; back: string
 const HOURS: Record<string, number> = {
   fracoes: 6, potencias: 4, raizes: 4, percentagens: 5, 'equacoes-1-grau': 5, 'equacoes-2-grau': 6,
   'sistemas-equacoes': 5, 'funcao-quadratica': 6, 'funcao-afim': 5, probabilidades: 5,
+  'trigonometria-triangulo-retangulo': 5, 'circulo-trigonometrico': 5, 'funcoes-trigonometricas': 6,
 }
 
 export const MODULES: Module[] = topicsJson.modules.map((m) => ({

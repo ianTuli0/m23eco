@@ -46,7 +46,7 @@ export function topicStats(answers: Answer[], logs: ReviewLog[], progress: Recor
 export const pct = (x: number | null | undefined) => (x == null ? '—' : `${Math.round(x * 100)}%`)
 
 // ---------- Plano adaptativo ----------
-export interface PlanItem { topic: Topic; status: Progress['status']; start: Date; end: Date; late: boolean; referenceEnd: Date }
+export interface PlanItem { topic: Topic; status: Progress['status']; start: Date; end: Date; referenceEnd: Date }
 export interface Milestone { title: string; date: Date }
 export interface Plan { items: PlanItem[]; finish: Date; deadline: Date; fits: boolean; neededHoursPerDay: number; milestones: Milestone[] }
 
@@ -77,7 +77,7 @@ export function buildPlan(profile: Profile, progress: Record<string, Progress>, 
     const referenceEnd = monthEnd(topic.referencePeriod)
     if (p.status === 'completed' || p.status === 'review') {
       const d = p.completed_at ? new Date(p.completed_at) : t0
-      items.push({ topic, status: p.status, start: p.started_at ? new Date(p.started_at) : d, end: d, late: false, referenceEnd })
+      items.push({ topic, status: p.status, start: p.started_at ? new Date(p.started_at) : d, end: d, referenceEnd })
       continue
     }
     if (p.planned_date) {
@@ -96,7 +96,7 @@ export function buildPlan(profile: Profile, progress: Record<string, Progress>, 
       need -= used
       remainingToday -= used
     }
-    items.push({ topic, status: p.status, start: start ?? cursor, end: cursor, late: referenceEnd < t0, referenceEnd })
+    items.push({ topic, status: p.status, start: start ?? cursor, end: cursor, referenceEnd })
   }
   const finish = items.reduce((m, i) => (i.end > m ? i.end : m), t0)
   // horas/dia necessárias para acabar até ao prazo
